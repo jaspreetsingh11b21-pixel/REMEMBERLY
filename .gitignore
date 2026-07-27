@@ -1,0 +1,54 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+firebase-service-account*.json
+*firebase-adminsdk*.json
+Mobile/google-services.json
+Blue_dream_agents/Tools/credentials.json
+Blue_dream_agents/Tools/token.pickle
+
+# Python caches, environments, and test output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Node and Expo generated output
+UI/node_modules/
+UI/dist/
+Mobile/node_modules/
+Mobile/.expo/
+Mobile/dist/
+Mobile/android/
+Mobile/ios/
+
+# Runtime and private local data
+Storage/
+Proof/
+References/
+text_scripts_for_video/
+/hidden-data/
+
+# Local agent, editor, and OS files
+SESSIONS.md
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*~
